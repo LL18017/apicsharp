@@ -1,0 +1,6 @@
+@primeraApi_HostAddress = http://localhost:5293
+
+GET {{primeraApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
